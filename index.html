@@ -1,239 +1,634 @@
 <!DOCTYPE html>
+<html lang="id">
 
-<html lang="id"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Gemilang Katun Homepage</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400,700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#ee2b6c",
-                        "background-light": "#f8f6f6",
-                        "background-dark": "#221016",
-                        "clay-pink": "#ffd6e0",
-                        "clay-blue": "#d6eaff",
-                        "clay-green": "#d6f5e1",
-                        "clay-yellow": "#fff4d6",
-                    },
-                    fontFamily: {
-                        "display": ["Plus Jakarta Sans", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "1.5rem",
-                        "lg": "2.5rem",
-                        "xl": "4rem",
-                        "full": "9999px"
-                    },
-                    boxShadow: {
-                        'clay': 'inset -8px -8px 12px rgba(0,0,0,0.05), inset 8px 8px 12px rgba(255,255,255,0.8), 10px 10px 20px rgba(0,0,0,0.05)',
-                        'clay-active': 'inset 4px 4px 8px rgba(0,0,0,0.1), inset -4px -4px 8px rgba(255,255,255,0.8)',
-                        'pillowy': '0 20px 40px -15px rgba(238, 43, 108, 0.2)'
-                    }
-                },
-            },
-        }
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemilang Katun - Vendor Outbound Batu Malang Terpercaya</title>
+    <meta name="description"
+        content="Gemilang Katun adalah vendor outbound terpercaya di Batu Malang. Paket outbound, team building, gathering perusahaan, dan wisata keluarga di Coban Talun." />
+    <meta name="keywords"
+        content="vendor outbound batu malang terpercaya, fun offroad batu, outbound coban talun, team building batu malang" />
+    <meta name="author" content="Ulil" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://gemilangkatun.com/" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gemilang Katun - Vendor Outbound Batu Malang Terpercaya" />
+    <meta property="og:description"
+        content="Vendor outbound terpercaya di Batu Malang. Paket team building, gathering, dan wisata keluarga di Coban Talun." />
+    <meta property="og:url" content="https://gemilangkatun.com/" />
+    <meta property="og:site_name" content="Gemilang Katun" />
+    <meta property="og:image" content="https://gemilangkatun.com/img/og-home.jpg" />
+    <meta property="og:locale" content="id_ID" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gemilang Katun - Vendor Outbound Batu Malang Terpercaya" />
+    <meta name="twitter:description" content="Vendor outbound terpercaya di Batu Malang." />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" />
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" />
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context":"https://schema.org",
+        "@type":"LocalBusiness",
+        "name":"Gemilang Katun",
+        "description":"Vendor outbound terpercaya di Batu Malang",
+        "url":"https://gemilangkatun.com",
+        "telephone":"+6281234567890",
+        "address":{"@type":"PostalAddress","streetAddress":"Jl. Ir. Soekarno No. 45","addressLocality":"Batu","addressRegion":"Jawa Timur","postalCode":"65314","addressCountry":"ID"},
+        "geo":{"@type":"GeoCoordinates","latitude":"-7.8672","longitude":"112.5239"},
+        "openingHours":"Mo-Su 08:00-17:00",
+        "priceRange":"Rp150.000 - Rp500.000"
+    }
     </script>
-<style>
+    <style>
+        :root {
+            --primary: #ee2b6c;
+            --primary-dark: #c41e54;
+            --primary-light: #fff0f5;
+            --bg-light: #f8f6f6;
+            --clay-pink: #ffd6e0;
+            --clay-blue: #d6eaff;
+            --clay-green: #d6f5e1;
+            --clay-yellow: #fff4d6;
+        }
+
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg-light);
         }
+
+        .navbar-glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px rgba(238, 43, 108, 0.08);
+        }
+
+        .btn-primary-clay {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            box-shadow: inset -4px -4px 8px rgba(0, 0, 0, 0.2), inset 4px 4px 8px rgba(255, 255, 255, 0.3), 0 10px 20px rgba(238, 43, 108, 0.3);
+            transition: all 0.2s;
+        }
+
+        .btn-primary-clay:hover {
+            background: var(--primary-dark);
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px rgba(238, 43, 108, 0.35);
+        }
+
         .clay-card {
-            background-color: white;
-            box-shadow: inset -10px -10px 15px rgba(0,0,0,0.02), inset 10px 10px 15px rgba(255,255,255,0.9), 15px 15px 30px rgba(0,0,0,0.05);
-            transition: transform 0.2s ease;
+            background: #fff;
+            box-shadow: inset -10px -10px 15px rgba(0, 0, 0, 0.02), inset 10px 10px 15px rgba(255, 255, 255, 0.9), 15px 15px 30px rgba(0, 0, 0, 0.05);
+            border-radius: 1.5rem;
+            transition: transform 0.3s;
         }
+
         .clay-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
         }
-        .clay-button {
-            box-shadow: inset -4px -4px 8px rgba(0,0,0,0.2), inset 4px 4px 8px rgba(255,255,255,0.3), 0 10px 20px rgba(238, 43, 108, 0.3);
+
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--bg-light) 50%, var(--clay-blue) 100%);
         }
-        .squishy-text {
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+
+        .section-title {
+            font-weight: 800;
+            color: #1e293b;
+        }
+
+        .text-primary-custom {
+            color: var(--primary) !important;
+        }
+
+        .bg-primary-custom {
+            background-color: var(--primary) !important;
+        }
+
+        .badge-clay {
+            background: var(--clay-yellow);
+            color: #92400e;
+            font-weight: 700;
+            font-size: 0.75rem;
+            padding: 6px 16px;
+            border-radius: 999px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .footer-dark {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        .wa-float {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .wa-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .wa-btn:hover {
+            transform: scale(1.12);
+        }
+
+        .wa-btn-green {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: #fff;
+        }
+
+        .scroll-top-btn {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: #fff;
+        }
+
+        .scroll-top-btn.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top-btn {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+
+        .about-img-wrapper {
+            position: relative;
+        }
+
+        .about-img-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: -12px;
+            right: 12px;
+            bottom: 12px;
+            border: 3px solid var(--primary);
+            border-radius: 1.5rem;
+            z-index: 0;
+        }
+
+        .about-img-wrapper img {
+            position: relative;
+            z-index: 1;
+            border-radius: 1.5rem;
+        }
+
+        .artikel-card img {
+            transition: transform 0.5s;
+        }
+
+        .artikel-card:hover img {
+            transform: scale(1.08);
+        }
+
+        @media (max-width: 767px) {
+            .hero-title {
+                font-size: 2.2rem !important;
+            }
+
+            .wa-float {
+                bottom: 16px;
+                right: 16px;
+            }
+
+            .wa-btn {
+                width: 48px;
+                height: 48px;
+            }
         }
     </style>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary/30">
-<div class="relative min-h-screen w-full flex flex-col overflow-x-hidden">
-<div class="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-[1100px] z-50">
-<header class="clay-card bg-white/80 backdrop-blur-md rounded-full px-8 py-3 flex items-center justify-between border border-white/50">
-<div class="flex items-center gap-3">
-<div class="bg-primary size-10 rounded-full flex items-center justify-center text-white clay-button">
-<span class="material-symbols-outlined font-bold">bubble_chart</span>
-</div>
-<h2 class="text-slate-900 text-xl font-extrabold tracking-tight">Gemilang<span class="text-primary">Katun</span></h2>
-</div>
-<nav class="hidden md:flex items-center gap-8">
-<a class="text-slate-600 hover:text-primary font-bold transition-colors" href="#">Beranda</a>
-<a class="text-slate-600 hover:text-primary font-bold transition-colors" href="#">Paket</a>
-<a class="text-slate-600 hover:text-primary font-bold transition-colors" href="#">Lokasi</a>
-<a class="text-slate-600 hover:text-primary font-bold transition-colors" href="#">Galeri</a>
-</nav>
-<div class="flex items-center gap-4">
-<button class="bg-primary text-white font-extrabold px-6 py-2.5 rounded-full clay-button text-sm uppercase tracking-wider">
-                        Pesan
-                    </button>
-<div class="size-10 rounded-full bg-clay-pink border-2 border-white shadow-clay flex items-center justify-center overflow-hidden">
-<img class="w-full h-full object-cover" data-alt="Avatar user playfully illustrated" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwAaQBe_eJ7dOerI6QZRp9zY-dz1J-ynZs2exSX8_qlry5x9e4ZfHYwuXNZf3HWqarO6AfpI4LsfjPHjgES4WRfSMwRSV_4UQw17wyR85WrfvOBWo7_pnDjj94yWwpI9nyZXg-DD547Y-AOkHaNNUczA9OVZDG8zffaYSdGOV-Kk9Lw8BL40RYwsLamFdtO7di-p6aMmZrMwmLS2n8eikouTu841uXS6BJRvGI3rNJepj2qSvQBl9JQMJ6ix2oBSe20N43sKF4k9WQ"/>
-</div>
-</div>
-</header>
-</div>
-<main class="flex-grow pt-32 pb-20 px-6">
-<div class="max-w-[1200px] mx-auto">
-<section class="flex flex-col items-center text-center mb-24">
-<div class="relative mb-8">
-<span class="inline-block bg-clay-yellow px-4 py-1.5 rounded-full text-slate-700 font-bold text-xs uppercase tracking-widest mb-4 shadow-clay">
-                            #1 Outbound Adventure di Batu
-                        </span>
-<h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 leading-[1.1] squishy-text">
-                            Petualangan <span class="text-primary italic">Empuk</span> &amp; <br/>Seru di Batu!
-                        </h1>
-</div>
-<p class="text-lg md:text-xl text-slate-500 max-w-2xl mb-10 font-medium">
-                        Rasakan pengalaman outbound paling nyaman dan menyenangkan dengan sentuhan ajaib di alam asri Malang. Squishy, seru, dan tak terlupakan!
-                    </p>
-<div class="flex flex-wrap justify-center gap-6">
-<button class="bg-primary text-white text-lg font-black px-10 py-5 rounded-xl clay-button flex items-center gap-3 scale-110">
-                            Mulai Petualangan
-                            <span class="material-symbols-outlined">rocket_launch</span>
-</button>
-<button class="bg-white text-slate-800 text-lg font-black px-10 py-5 rounded-xl clay-card flex items-center gap-3">
-                            Lihat Galeri
-                        </button>
-</div>
-<div class="mt-20 w-full h-[400px] rounded-xl overflow-hidden shadow-pillowy relative group">
-<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent z-10"></div>
-<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Scenery of Batu Malang with lush green trees and outbound park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyz3v9AxID-2VmVVA2u41ekPx_juOrJt0QyuJhQKjyfemH3bwA_D15-gZeKK3MPEUedRSDT-1EecqfBUe1Jz7zkT5NHGg3BYBNNsB76EE655Vs-1FxUBqRbL0frER0gEr2-8HVQCxbVnlNssLFuAO1gp8XqDz3Dw2nXj7aX-H3udASidh_MdLZ_0MdQczamRnp9NnFMyrBzdLd7bpqeBdBZDvfHY-O9eV3n7X94SeMSZbKHr1bk65Hf7_p_xolY5ShMulrhYIspje4"/>
-<div class="absolute bottom-10 left-10 z-20 text-white text-left">
-<h3 class="text-3xl font-black">Coban Talun Park</h3>
-<p class="font-medium opacity-90">Lokasi strategis dengan udara pegunungan yang segar.</p>
-</div>
-</div>
-</section>
-<section class="mb-24">
-<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
-<div class="max-w-md">
-<h2 class="text-4xl font-black text-slate-900 mb-4">Layanan Seru Kami</h2>
-<p class="text-slate-500 font-medium">Pilih aktivitas favoritmu yang sudah kami kemas dengan konsep claymorphism yang estetik.</p>
-</div>
-<button class="text-primary font-bold flex items-center gap-2 hover:underline">
-                            Lihat semua layanan <span class="material-symbols-outlined">arrow_forward</span>
-</button>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-<div class="bg-clay-blue p-8 rounded-xl clay-card flex flex-col gap-6 text-center group">
-<div class="bg-white size-20 mx-auto rounded-full flex items-center justify-center shadow-clay group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-4xl text-blue-500 font-bold">groups</span>
-</div>
-<div>
-<h3 class="text-xl font-extrabold text-slate-800 mb-2">Team Building</h3>
-<p class="text-slate-600 text-sm font-medium">Perkuat kerjasama tim dengan cara yang mengasyikkan.</p>
-</div>
-</div>
-<div class="bg-clay-pink p-8 rounded-xl clay-card flex flex-col gap-6 text-center group">
-<div class="bg-white size-20 mx-auto rounded-full flex items-center justify-center shadow-clay group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-4xl text-pink-500 font-bold">air</span>
-</div>
-<div>
-<h3 class="text-xl font-extrabold text-slate-800 mb-2">Flying Fox</h3>
-<p class="text-slate-600 text-sm font-medium">Meluncur tinggi di udara dengan keamanan super empuk.</p>
-</div>
-</div>
-<div class="bg-clay-green p-8 rounded-xl clay-card flex flex-col gap-6 text-center group">
-<div class="bg-white size-20 mx-auto rounded-full flex items-center justify-center shadow-clay group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-4xl text-emerald-500 font-bold">target</span>
-</div>
-<div>
-<h3 class="text-xl font-extrabold text-slate-800 mb-2">Paintball</h3>
-<p class="text-slate-600 text-sm font-medium">Strategi perang penuh warna dan tawa ceria.</p>
-</div>
-</div>
-<div class="bg-clay-yellow p-8 rounded-xl clay-card flex flex-col gap-6 text-center group">
-<div class="bg-white size-20 mx-auto rounded-full flex items-center justify-center shadow-clay group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-4xl text-amber-500 font-bold">kayaking</span>
-</div>
-<div>
-<h3 class="text-xl font-extrabold text-slate-800 mb-2">Rafting</h3>
-<p class="text-slate-600 text-sm font-medium">Mengarungi jeram seru dengan pelampung premium.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="clay-card bg-slate-900 rounded-xl p-12 md:p-20 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
-<div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 blur-[100px] rounded-full"></div>
-<div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/20 blur-[100px] rounded-full"></div>
-<div class="relative z-10 flex-1">
-<h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Kenapa Memilih Gemilang?</h2>
-<div class="space-y-8">
-<div class="flex gap-6">
-<div class="bg-white/10 size-12 rounded-full flex flex-shrink-0 items-center justify-center border border-white/20">
-<span class="material-symbols-outlined text-primary font-bold">shield</span>
-</div>
-<div>
-<h4 class="text-white text-lg font-bold mb-1">Keamanan Utama</h4>
-<p class="text-slate-400">Peralatan standar internasional yang empuk dan aman untuk segala usia.</p>
-</div>
-</div>
-<div class="flex gap-6">
-<div class="bg-white/10 size-12 rounded-full flex flex-shrink-0 items-center justify-center border border-white/20">
-<span class="material-symbols-outlined text-clay-blue font-bold">mood</span>
-</div>
-<div>
-<h4 class="text-white text-lg font-bold mb-1">Pemandu Ramah</h4>
-<p class="text-slate-400">Kakak pemandu yang ceria, berpengalaman, dan selalu siap membantu.</p>
-</div>
-</div>
-<div class="flex gap-6">
-<div class="bg-white/10 size-12 rounded-full flex flex-shrink-0 items-center justify-center border border-white/20">
-<span class="material-symbols-outlined text-clay-yellow font-bold">location_on</span>
-</div>
-<div>
-<h4 class="text-white text-lg font-bold mb-1">Lokasi Strategis</h4>
-<p class="text-slate-400">Terletak di jantung wisata Batu, Malang dengan akses yang sangat mudah.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="relative z-10 flex-1 flex justify-center">
-<div class="bg-white p-4 rounded-xl shadow-pillowy transform rotate-3">
-<img class="rounded-lg" data-alt="A group of happy children in colorful safety gear playing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQlaaOel3nXCES1DVoSl7soGhOHha06Zc8a8IYmB8-TRds73PKtaiuBVmxKR6BnoHPbmdgGIbm14sshtStMEVnvbgCGm7MDH8mozcQj5adDA-cFQNtcZPlhJ7V1qphvDHZo2Jg7LbU1-Za4dfnwcHkGV3yCfb_k4pMkUcPq7dD2KYahmA9KYg_OjMxwi3Y3Vs1S6lcKCI-sgRqOzgfu5s6vLOuMKXIputu7Zqyj-aOrExQbM1NqS-pX7pRazwZlvEzvAo_z1VeUgRl"/>
-<div class="mt-4 text-center italic font-bold text-slate-800">"Petualangan terbaik kami!"</div>
-</div>
-</div>
-</section>
-</div>
-</main>
-<footer class="bg-white border-t border-slate-100 py-12 px-6">
-<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-<div class="flex items-center gap-3">
-<div class="bg-primary size-8 rounded-full flex items-center justify-center text-white">
-<span class="material-symbols-outlined text-sm font-bold">bubble_chart</span>
-</div>
-<h2 class="text-slate-900 text-lg font-extrabold tracking-tight">Gemilang Katun</h2>
-</div>
-<p class="text-slate-400 text-sm font-medium">© 2024 Gemilang Katun Outbound. Made with joy in Batu.</p>
-<div class="flex gap-6">
-<a class="size-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-primary hover:text-white transition-all shadow-clay" href="#"><span class="material-symbols-outlined">public</span></a>
-<a class="size-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-primary hover:text-white transition-all shadow-clay" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
-<a class="size-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-primary hover:text-white transition-all shadow-clay" href="#"><span class="material-symbols-outlined">chat_bubble</span></a>
-</div>
-</div>
-</footer>
-<div class="fixed bottom-8 right-8 flex flex-col gap-4 z-50">
-<button class="bg-[#25D366] text-white size-16 rounded-full clay-button flex items-center justify-center shadow-pillowy group transition-all hover:scale-110">
-<svg class="size-8" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
-</button>
-<button class="bg-clay-blue text-blue-600 size-16 rounded-full clay-card flex items-center justify-center shadow-pillowy group transition-all hover:scale-110">
-<span class="material-symbols-outlined text-3xl font-bold">arrow_upward</span>
-</button>
-</div>
-</div>
-</body></html>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md fixed-top px-3 py-2" style="top:12px;" id="mainNavbar">
+        <div class="container">
+            <div class="navbar-glass rounded-pill px-4 py-2 d-flex align-items-center justify-content-between w-100">
+                <a class="navbar-brand d-flex align-items-center gap-2 m-0" href="index.html">
+                    <div class="bg-primary-custom rounded-circle d-flex align-items-center justify-content-center"
+                        style="width:40px;height:40px;">
+                        <i class="bi bi-tsunami text-white fs-5"></i>
+                    </div>
+                    <span class="fw-bold fs-5 text-dark">Gemilang<span class="text-primary-custom">Katun</span></span>
+                </a>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navMenu" aria-label="Toggle navigation">
+                    <i class="bi bi-list fs-3 text-primary-custom"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+                    <ul class="navbar-nav gap-3 mx-auto">
+                        <li class="nav-item"><a class="nav-link fw-bold text-primary-custom"
+                                href="index.html">Beranda</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold text-secondary" href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/6281234567890?text=Halo%20Gemilang%20Katun%2C%20saya%20ingin%20bertanya%20tentang%20paket%20outbound"
+                    class="btn btn-primary-clay rounded-pill px-4 py-2 fw-bold text-sm d-none d-md-inline-block"
+                    target="_blank" rel="noopener">
+                    <i class="bi bi-whatsapp me-1"></i> Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-gradient pt-5 mt-5" id="hero">
+            <div class="container py-5 text-center">
+                <span class="badge-clay d-inline-block mb-3">#1 Outbound Adventure di Batu</span>
+                <h1 class="display-4 fw-bold hero-title mb-3" style="line-height:1.1;">
+                    Petualangan <span class="text-primary-custom fst-italic">Seru</span> &amp;<br />Tak Terlupakan di
+                    Batu!
+                </h1>
+                <p class="lead text-secondary mx-auto mb-4" style="max-width:640px;">
+                    Gemilang Katun adalah <strong>vendor outbound Batu Malang terpercaya</strong>. Rasakan pengalaman
+                    outbound paling nyaman dan menyenangkan di alam asri Kota Batu.
+                </p>
+                <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
+                    <a href="https://wa.me/6281234567890?text=Halo%20saya%20tertarik%20dengan%20paket%20outbound"
+                        class="btn btn-primary-clay btn-lg rounded-pill px-5 py-3 fw-bold" target="_blank"
+                        rel="noopener">
+                        <i class="bi bi-rocket-takeoff me-2"></i>Mulai Petualangan
+                    </a>
+                    <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20melihat%20galeri"
+                        class="btn btn-light clay-card btn-lg rounded-pill px-5 py-3 fw-bold" target="_blank"
+                        rel="noopener">
+                        <i class="bi bi-images me-2"></i>Lihat Galeri
+                    </a>
+                </div>
+                <div class="rounded-4 overflow-hidden mx-auto position-relative" style="max-width:1000px;height:400px;">
+                    <div class="position-absolute bottom-0 start-0 w-100 h-50"
+                        style="background:linear-gradient(to top,rgba(0,0,0,0.5),transparent);z-index:2;"></div>
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyz3v9AxID-2VmVVA2u41ekPx_juOrJt0QyuJhQKjyfemH3bwA_D15-gZeKK3MPEUedRSDT-1EecqfBUe1Jz7zkT5NHGg3BYBNNsB76EE655Vs-1FxUBqRbL0frER0gEr2-8HVQCxbVnlNssLFuAO1gp8XqDz3Dw2nXj7aX-H3udASidh_MdLZ_0MdQczamRnp9NnFMyrBzdLd7bpqeBdBZDvfHY-O9eV3n7X94SeMSZbKHr1bk65Hf7_p_xolY5ShMulrhYIspje4"
+                        alt="Pemandangan alam outbound di Coban Talun Batu Malang" class="w-100 h-100"
+                        style="object-fit:cover;" loading="lazy" />
+                    <div class="position-absolute bottom-0 start-0 p-4 text-white" style="z-index:3;">
+                        <h3 class="fw-bold fs-4">Coban Talun Park</h3>
+                        <p class="mb-0 opacity-75">Lokasi strategis dengan udara pegunungan yang segar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan Section -->
+        <section class="py-5" id="layanan">
+            <div class="container py-4">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
+                    <div>
+                        <h2 class="section-title display-6 mb-2">Layanan Seru Kami</h2>
+                        <p class="text-secondary">Pilih aktivitas favoritmu bersama Gemilang Katun.</p>
+                    </div>
+                    <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20tahu%20semua%20layanan"
+                        class="text-decoration-none text-primary-custom fw-bold" target="_blank" rel="noopener">
+                        Lihat semua layanan <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-lg-3">
+                        <div class="clay-card p-4 text-center h-100" style="background:var(--clay-blue);">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                                style="width:64px;height:64px;">
+                                <i class="bi bi-people-fill fs-3 text-primary"></i>
+                            </div>
+                            <h3 class="fw-bold fs-6">Team Building</h3>
+                            <p class="text-secondary small mb-0">Perkuat kerjasama tim dengan cara mengasyikkan.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="clay-card p-4 text-center h-100" style="background:var(--clay-pink);">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                                style="width:64px;height:64px;">
+                                <i class="bi bi-wind fs-3 text-danger"></i>
+                            </div>
+                            <h3 class="fw-bold fs-6">Flying Fox</h3>
+                            <p class="text-secondary small mb-0">Meluncur tinggi di udara dengan keamanan terjamin.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="clay-card p-4 text-center h-100" style="background:var(--clay-green);">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                                style="width:64px;height:64px;">
+                                <i class="bi bi-bullseye fs-3 text-success"></i>
+                            </div>
+                            <h3 class="fw-bold fs-6">Paintball</h3>
+                            <p class="text-secondary small mb-0">Strategi perang penuh warna dan tawa ceria.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="clay-card p-4 text-center h-100" style="background:var(--clay-yellow);">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                                style="width:64px;height:64px;">
+                                <i class="bi bi-water fs-3 text-warning"></i>
+                            </div>
+                            <h3 class="fw-bold fs-6">Rafting</h3>
+                            <p class="text-secondary small mb-0">Mengarungi jeram seru dengan pelampung premium.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="py-5" id="tentang">
+            <div class="container py-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <div class="about-img-wrapper">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQlaaOel3nXCES1DVoSl7soGhOHha06Zc8a8IYmB8-TRds73PKtaiuBVmxKR6BnoHPbmdgGIbm14sshtStMEVnvbgCGm7MDH8mozcQj5adDA-cFQNtcZPlhJ7V1qphvDHZo2Jg7LbU1-Za4dfnwcHkGV3yCfb_k4pMkUcPq7dD2KYahmA9KYg_OjMxwi3Y3Vs1S6lcKCI-sgRqOzgfu5s6vLOuMKXIputu7Zqyj-aOrExQbM1NqS-pX7pRazwZlvEzvAo_z1VeUgRl"
+                                alt="Tim Gemilang Katun sedang melakukan kegiatan outbound"
+                                class="img-fluid rounded-4 shadow" loading="lazy" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="badge-clay d-inline-block mb-3">Tentang Kami</span>
+                        <h2 class="section-title display-6 mb-3">Kenapa Memilih <span
+                                class="text-primary-custom">Gemilang Katun?</span></h2>
+                        <p class="text-secondary mb-4">
+                            <strong>Gemilang Katun</strong> adalah vendor outbound Batu Malang terpercaya yang
+                            berpengalaman menyelenggarakan kegiatan outbound, team building, gathering perusahaan, dan
+                            wisata keluarga di kawasan Batu &amp; Coban Talun. Kami berkomitmen menghadirkan pengalaman
+                            petualangan terbaik dengan standar keamanan internasional.
+                        </p>
+                        <div class="row g-3 mb-4">
+                            <div class="col-12">
+                                <div class="d-flex gap-3 align-items-start">
+                                    <div class="bg-primary-custom bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                                        style="width:48px;height:48px;background:rgba(238,43,108,0.1);">
+                                        <i class="bi bi-shield-check text-primary-custom fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold fs-6 mb-1">Keamanan Utama</h4>
+                                        <p class="text-secondary small mb-0">Peralatan standar internasional yang aman
+                                            untuk segala usia.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="d-flex gap-3 align-items-start">
+                                    <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                                        style="width:48px;height:48px;background:rgba(238,43,108,0.1);">
+                                        <i class="bi bi-emoji-smile text-primary-custom fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold fs-6 mb-1">Pemandu Profesional</h4>
+                                        <p class="text-secondary small mb-0">Kakak pemandu berpengalaman, ceria, dan
+                                            selalu siap membantu.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="d-flex gap-3 align-items-start">
+                                    <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                                        style="width:48px;height:48px;background:rgba(238,43,108,0.1);">
+                                        <i class="bi bi-geo-alt text-primary-custom fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold fs-6 mb-1">Lokasi Strategis</h4>
+                                        <p class="text-secondary small mb-0">Di jantung wisata Batu, Malang dengan akses
+                                            sangat mudah.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20Gemilang%20Katun"
+                            class="btn btn-primary-clay rounded-pill px-4 py-2 fw-bold" target="_blank" rel="noopener">
+                            <i class="bi bi-whatsapp me-1"></i> Hubungi Kami Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artikel Section (3 artikel) -->
+        <section class="py-5" id="artikel">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="section-title display-6 mb-2">Artikel <span class="text-primary-custom">Terbaru</span>
+                    </h2>
+                    <p class="text-secondary mx-auto" style="max-width:560px;">Inspirasi petualangan outdoor dan tips
+                        wisata terbaik dari tim Gemilang Katun.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="clay-card overflow-hidden h-100 artikel-card">
+                            <div class="overflow-hidden" style="height:220px;">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKovPXa-CTz7xg9dnNPJeTIeTl4rt-DRF-dRZd3-rA8jElDXyGzyGHzXp9nU4cvVamJCMn6Sjj87lzf5fqteYhycBLLDiFHBYTJwPz4j7IA35Cy-mSmv7ukeVYto7GcNCs5i-ud_470AN4P50M_3HyIU1gi-aPlug4SM6ZxmGxanQNinPPNfE7NuPpuWNI_DAci8lDmcBxsv1zmebQ81duZqFduDoWEaFF1WzafjxdzStu2uEjQZ1ChaEgeDIVUcCLHkmDT2y4QDbr"
+                                    alt="Fun Offroad Batu Rute Coban Talun" class="w-100 h-100"
+                                    style="object-fit:cover;" loading="lazy" />
+                            </div>
+                            <div class="p-4">
+                                <span class="badge rounded-pill mb-2"
+                                    style="background:var(--clay-yellow);color:#92400e;">Panduan</span>
+                                <h3 class="fw-bold fs-5 mb-2">Fun Offroad Batu: Rute Terbaik di Coban Talun</h3>
+                                <p class="text-secondary small mb-3">Panduan lengkap rute fun offroad Batu via Coban
+                                    Talun yang wajib dicoba.</p>
+                                <a href="artikel-1.html"
+                                    class="btn btn-primary-clay rounded-pill px-4 py-2 fw-bold w-100">Baca
+                                    Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="clay-card overflow-hidden h-100 artikel-card">
+                            <div class="overflow-hidden" style="height:220px;">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_dapjEFCTBIrJumoKsoBt4_PYV_tcxspBI4APCMxsAAaxBDoPQ7Lidq_evXaefpI4xOXdaEO1KyBPLg4zb1YgeWsbtJ8hyXQZfV2_TsZ_a5XL-BS8S5pw0v384-QruCQJLfasOA3eqUT4QbHI0VMEPKfNMaMZmGMBb6LEtOA0j0PD1qKTRtfWc3DLCMd5DdRNLpv0wMhpP1obPd7Vxjhp-1syv_z4g4SSqLqqzSstPBS1XFMDNx-CWzRUF5HQ2yrc_nztQmTVw9IP"
+                                    alt="Paket Outbound Team Building Batu Malang" class="w-100 h-100"
+                                    style="object-fit:cover;" loading="lazy" />
+                            </div>
+                            <div class="p-4">
+                                <span class="badge rounded-pill mb-2"
+                                    style="background:var(--clay-blue);color:#1e40af;">Tips</span>
+                                <h3 class="fw-bold fs-5 mb-2">Paket Outbound Team Building Terbaik di Batu Malang</h3>
+                                <p class="text-secondary small mb-3">Rekomendasi paket team building seru untuk
+                                    perusahaan Anda.</p>
+                                <a href="artikel-2.html"
+                                    class="btn btn-primary-clay rounded-pill px-4 py-2 fw-bold w-100">Baca
+                                    Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="clay-card overflow-hidden h-100 artikel-card">
+                            <div class="overflow-hidden" style="height:220px;">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0HWrEp-Y4psrSKJKUgcvIKPEcHLs7agDCEBXFLxlO7iYfKC2DsCZeBlINQym3gIV4SMO-S3Loci0obMJWa5R9_O4InyZRMRES41BmucijYLYo0B8BO2FNeRj1k8fNKGamWk8cRAAIG6MTLiAUJZDYWCwmzqNihAtPuvtOnOgdfpcrzT1xxI2PL0yB_S-w-OlqAZQOgvV0nHtpgsj1gtMFquKjMEArzvrG6gg0-fVlSq25FOoEzsS_oSq77o3gsaeusxk9RWVsTte2"
+                                    alt="Wisata Outbound Keluarga di Batu Malang" class="w-100 h-100"
+                                    style="object-fit:cover;" loading="lazy" />
+                            </div>
+                            <div class="p-4">
+                                <span class="badge rounded-pill mb-2"
+                                    style="background:var(--clay-green);color:#166534;">Wisata</span>
+                                <h3 class="fw-bold fs-5 mb-2">Wisata Outbound Keluarga Seru di Batu Malang</h3>
+                                <p class="text-secondary small mb-3">Destinasi outbound ramah keluarga yang wajib
+                                    dikunjungi.</p>
+                                <a href="artikel-3.html"
+                                    class="btn btn-primary-clay rounded-pill px-4 py-2 fw-bold w-100">Baca
+                                    Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="blog.html" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-bold">Lihat Semua Artikel
+                        <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-5" id="cta">
+            <div class="container py-4">
+                <div class="rounded-4 p-5 text-white position-relative overflow-hidden"
+                    style="background:linear-gradient(135deg, #1e293b, #0f172a);">
+                    <div class="position-absolute top-0 end-0"
+                        style="width:250px;height:250px;background:rgba(238,43,108,0.2);filter:blur(80px);border-radius:50%;">
+                    </div>
+                    <div class="position-absolute bottom-0 start-0"
+                        style="width:250px;height:250px;background:rgba(59,130,246,0.2);filter:blur(80px);border-radius:50%;">
+                    </div>
+                    <div class="row align-items-center position-relative" style="z-index:2;">
+                        <div class="col-lg-7 mb-4 mb-lg-0">
+                            <h2 class="display-6 fw-bold mb-3">Siap Memulai Petualangan?</h2>
+                            <p class="opacity-75 mb-0">Hubungi kami sekarang dan dapatkan penawaran terbaik untuk
+                                kegiatan outbound Anda di Batu, Malang.</p>
+                        </div>
+                        <div class="col-lg-5 text-lg-end">
+                            <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20konsultasi%20paket%20outbound"
+                                class="btn btn-primary-clay rounded-pill px-5 py-3 fw-bold btn-lg" target="_blank"
+                                rel="noopener">
+                                <i class="bi bi-whatsapp me-2"></i>Chat via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="bg-primary-custom rounded-circle d-flex align-items-center justify-content-center"
+                            style="width:36px;height:36px;">
+                            <i class="bi bi-tsunami text-white"></i>
+                        </div>
+                        <span class="fw-bold fs-5">Gemilang<span class="text-primary-custom">Katun</span></span>
+                    </div>
+                    <p class="text-white-50 small mb-3">Partner terpercaya untuk petualangan outbound, gathering, dan
+                        camping seru di kawasan Batu, Malang.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                            style="width:36px;height:36px;background:rgba(255,255,255,0.1);"><i
+                                class="bi bi-facebook text-white"></i></a>
+                        <a href="#" class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                            style="width:36px;height:36px;background:rgba(255,255,255,0.1);"><i
+                                class="bi bi-instagram text-white"></i></a>
+                        <a href="#" class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                            style="width:36px;height:36px;background:rgba(255,255,255,0.1);"><i
+                                class="bi bi-tiktok text-white"></i></a>
+                        <a href="#" class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                            style="width:36px;height:36px;background:rgba(255,255,255,0.1);"><i
+                                class="bi bi-youtube text-white"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="fw-bold mb-3 fs-6">Tautan</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html"
+                                class="text-white-50 text-decoration-none small">Beranda</a></li>
+                        <li class="mb-2"><a href="blog.html" class="text-white-50 text-decoration-none small">Blog</a>
+                        </li>
+                        <li class="mb-2"><a href="#tentang" class="text-white-50 text-decoration-none small">Tentang
+                                Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 fs-6">Artikel Populer</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="artikel-1.html" class="text-white-50 text-decoration-none small">Fun
+                                Offroad Coban Talun</a></li>
+                        <li class="mb-2"><a href="artikel-2.html" class="text-white-50 text-decoration-none small">Team
+                                Building Batu</a></li>
+                        <li class="mb-2"><a href="artikel-3.html"
+                                class="text-white-50 text-decoration-none small">Wisata Keluarga Batu</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 fs-6">Kontak</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2 text-white-50 small"><i class="bi bi-geo-alt me-2 text-primary-custom"></i>Jl.
+                            Ir. Soekarno No. 45, Batu, Jawa Timur</li>
+                        <li class="mb-2 text-white-50 small"><i
+                                class="bi bi-telephone me-2 text-primary-custom"></i>0812-3456-7890</li>
+                        <li class="mb-2 text-white-50 small"><i
+                                class="bi bi-envelope me-2 text-primary-custom"></i>info@gemilangkatun.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary" />
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <p class="text-white-50 small mb-0">&copy; 2024 Gemilang Katun Outbound. Dibuat dengan <i
+                        class="bi bi-heart-fill text-primary-custom"></i> di Batu.</p>
+                <p class="text-white-50 small mb-0">Vendor Outbound Batu Malang Terpercaya</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WA & Scroll Top -->
+    <div class="wa-float">
+        <a href="https://wa.me/6281234567890?text=Halo%20Gemilang%20Katun" class="wa-btn wa-btn-green" target="_blank"
+            rel="noopener" aria-label="Chat WhatsApp">
+            <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+        </a>
+        <button class="wa-btn scroll-top-btn" id="scrollTopBtn" aria-label="Kembali ke atas"
+            onclick="window.scrollTo({top:0,behavior:'smooth'})">
+            <i class="bi bi-chevron-up fs-4 fw-bold"></i>
+        </button>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll to top button visibility
+        window.addEventListener('scroll', function () {
+            var btn = document.getElementById('scrollTopBtn');
+            if (window.scrollY > 300) { btn.classList.add('show'); } else { btn.classList.remove('show'); }
+        });
+    </script>
+</body>
+
+</html>
